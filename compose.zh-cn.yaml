@@ -1,0 +1,10 @@
+services:
+  nginx-zh-cn:
+    build:
+      context: .
+      dockerfile: Dockerfile.zh-cn
+    image: nginx-zh-cn:stable
+    container_name: nginx-zh-cn
+    ports:
+      - "8080:80"
+    restart: unless-stopped

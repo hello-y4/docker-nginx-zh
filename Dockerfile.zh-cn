@@ -1,0 +1,4 @@
+FROM nginx:stable
+
+COPY zh-cn/html/index.html /usr/share/nginx/html/index.html
+COPY zh-cn/html/50x.html /usr/share/nginx/html/50x.html
